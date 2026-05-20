@@ -2,7 +2,7 @@
 
 ## API Documentation
 
-![Swagger UI](screenshots/swagger-ui.png)
+![Swagger UI](screenshot/swagger-ui.png)
 
 # EvalForge
 
